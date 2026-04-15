@@ -1,6 +1,6 @@
 # Exa MCP Server
 
-A Model Context Protocol (MCP) server for Exa (formerly Metaphor) integration. Perform semantic web searches and content discovery using Exa's AI-powered search API.
+A Model Context Protocol (MCP) server for Exa - the fastest and most accurate web search API for AI. Perform semantic web searches and content discovery using Exa's search API.
 
 ## 🚀 Quick Start - Run in 30 Seconds
 
